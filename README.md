@@ -5,7 +5,7 @@ Proyecto final de Elementos de Aprendizaje de Máquina y Big Data (UPSO). Análi
 
 Proyecto final de la materia **Elementos de Aprendizaje de Máquina y Big Data** – Universidad Provincial del Sudoeste (UPSO).
 
-**Grupo 15:** Pistan Liliana, Almazan Alejandro y Monleón Lucrecia.
+**Grupo:** Pistan Liliana, Almazan Alejandro y Monleón Lucrecia.
 
 ## Objetivo
 Analizar los siniestros viales registrados en la Ciudad Autónoma de Buenos Aires entre 2019 y 2025 para entender cuándo y dónde ocurren, quiénes son las víctimas más afectadas y qué factores aumentan el riesgo de sufrir lesiones graves o mortales.
